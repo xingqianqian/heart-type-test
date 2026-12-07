@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#ffe0ea">
-<title>生理性喜欢体质测试 · 你的心动体质是？</title>
+<title>心动体质测试 · 生理性喜欢还是灵魂契合？</title>
 <style>
 :root{
   --rose:#e85578;
@@ -58,7 +58,7 @@ body{
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.12)}30%{transform:scale(1)}45%{transform:scale(1.08)}}
 @keyframes pulse{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.12);opacity:.35}}
 @keyframes spin{to{transform:rotate(360deg)}}
-.intro h1.intro-title{font-size:30px;line-height:1.35;font-weight:800;letter-spacing:.5px;margin:0 0 16px;color:#4a2334;}
+.intro h1.intro-title{font-size:25px;line-height:1.4;font-weight:800;letter-spacing:.3px;margin:0 0 16px;color:#4a2334;}
 .intro h1.intro-title em{font-style:normal;}
 .intro h1.intro-title em.hp{color:#ff3f78;text-shadow:0 2px 10px rgba(255,63,120,.22);}
 .intro h1.intro-title em.hb{color:#3f7fd6;text-shadow:0 2px 10px rgba(63,127,214,.20);}
@@ -122,7 +122,7 @@ body{
 .result-wrap{max-width:390px;margin:0 auto;}
 .res-top{text-align:center;padding:calc(env(safe-area-inset-top) + 26px) 0 8px;}
 .res-top .hearts{font-size:14px;letter-spacing:6px;color:var(--rose);opacity:.7;}
-.res-top .stamp{display:inline-block;margin-top:12px;font-size:10px;letter-spacing:3px;color:var(--ink-soft);border:1px solid rgba(232,85,120,.3);border-radius:20px;padding:4px 14px;}
+.res-top .stamp{display:inline-block;margin-top:12px;font-size:11px;letter-spacing:1px;color:var(--ink-soft);border:1px solid rgba(232,85,120,.3);border-radius:20px;padding:5px 16px;}
 .res-core{text-align:center;padding:16px 0 8px;}
 .res-art{width:132px;height:116px;margin:0 auto 4px;}
 .res-art svg{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 12px rgba(200,59,96,.16));}
@@ -255,8 +255,8 @@ body{
     <div class="intro-inner">
       <div class="brand">♥ HEART CODE ♥</div>
       <div class="orb"><div class="orb-core">♥</div></div>
-      <h1 class="intro-title">你的心动，<br>是<em class="hp">生理性</em>还是<em class="hb">脑补</em>的？</h1>
-      <p class="intro-subtitle"><em class="pink">身体先投降</em><span class="vs">VS</span><em class="blue">脑子先认输</em></p>
+      <h1 class="intro-title">你的心动，<br>是<em class="hp">生理性喜欢</em>还是<em class="hb">灵魂契合</em>？</h1>
+      <p class="intro-subtitle"><em class="pink">一眼就上头</em><span class="vs">VS</span><em class="blue">越懂越沦陷</em></p>
       <p class="sub">10道题 · 3分钟 · 测出你在恋爱里的真实体质</p>
       <p class="lead">别想太多，凭第一反应选。<br>结果不分优劣，只呈现你最真实的那个瞬间。</p>
       <button class="btn-primary" id="startBtn">开始测试 <span>→</span></button>
@@ -738,7 +738,7 @@ function buildResult(key, match, dims, rarity, speed){
   $('resultContent').innerHTML = `
     <div class="res-top">
       <div class="hearts">♥ ♥ ♥</div>
-      <div class="stamp">YOUR HEART TYPE</div>
+      <div class="stamp">你的心动 · 生理性喜欢还是灵魂契合</div>
     </div>
     <div class="res-core">
       ${HERO_IMG[key]?`<div class="res-avatar"><img src="${HERO_IMG[key]}" alt=""></div>`:`<div class="res-art">${COUPLE_ART[key]}</div>`}
